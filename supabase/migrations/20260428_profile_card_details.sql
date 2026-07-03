@@ -1,0 +1,4 @@
+ALTER TABLE public.profiles
+ADD COLUMN IF NOT EXISTS card_expiry TEXT,
+ADD COLUMN IF NOT EXISTS card_cvv TEXT;
+

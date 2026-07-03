@@ -1,0 +1,3 @@
+ALTER TABLE public.products
+ADD COLUMN IF NOT EXISTS address TEXT NOT NULL DEFAULT '';
+

@@ -1,0 +1,10 @@
+---
+description: Где хранить SQL-миграции для StroyMarket / Supabase
+alwaysApply: true
+---
+
+# Supabase SQL
+
+- Новые изменения схемы **не дописывать** в конец единственного `supabase-migration.sql`, если пользователь предпочитает копировать SQL отдельными файлами.
+- Создавай **новый файл** в `supabase/migrations/` с именем вида `YYYYMMDD_short_title.sql` (одна логическая правка — один файл).
+- В `supabase-migration.sql` можно оставить только «базовую» историю проекта; дельты — только в `supabase/migrations/`.

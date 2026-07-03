@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "QurulysGO",
+    "slug": "qurulysgo",
+    "version": "1.0.0",
+    "scheme": "qurulysgo",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "kz.stroymarket.app"
+    },
+    "android": {
+      "package": "kz.stroymarket.app",
+      "softwareKeyboardLayoutMode": "pan",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "QurulysGO нужен доступ к вашим фото для загрузки изображений товаров."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "QurulysGO использует геолокацию, чтобы подставить ваш город в фильтре объявлений.",
+          "locationWhenInUsePermission": "QurulysGO использует геолокацию, чтобы подставить ваш город в фильтре объявлений."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
